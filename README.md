@@ -1,0 +1,1 @@
+To run, place the GWP, GFS, and WVS datasets in "data" and create a new folder named "results". Then run get_clean_data.R, get_plot_data.R, make_plots.R, and run_sims.R, in that order. The latter may take several hours to finish.
